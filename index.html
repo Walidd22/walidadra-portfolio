@@ -143,7 +143,7 @@
         <p class="story__lede gs-reveal">
           I take systems from schema to production and stay with them after launch: online
           stores, restaurant platforms, an AI voice-interview HR platform, the operating system
-          that runs my agency, and the interface of a live trading platform. Where a client is
+          that runs my studio, and the interface of a live trading platform. Where a client is
           happy to be named, the project is named below and, where it is public, linked.
           <a href="engineering.html" data-cursor="expand">The engineering is written up in full →</a>
         </p>
@@ -182,12 +182,12 @@
             <h3 class="cap-card__title">AI-integrated products</h3>
             <p class="cap-card__body">
               A pipeline from script to voice to edited video to a published post, on the
-              Claude API, ElevenLabs and ffmpeg. SSRF and CSRF guards on the routes that act
+              LLM APIs, voice AI and ffmpeg. SSRF and CSRF guards on the routes that act
               for a user, and about 1,300 tests in CI.
             </p>
             <ul class="project-card__tags">
-              <li>Claude API</li>
-              <li>ElevenLabs</li>
+              <li>LLM APIs</li>
+              <li>Voice AI</li>
               <li>n8n</li>
             </ul>
           </article>
@@ -317,11 +317,11 @@
             <div class="project-card__body">
               <span class="project-card__state">Own product · in daily use</span>
               <h3 class="project-card__title">WebRift OS</h3>
-              <p class="project-card__desc">The private operating system that runs my agency: leads, proposals, pricing and invoicing, automated video production from script to publish, and AI agents that route each task to a local or cloud model. About 1,300 tests in CI.</p>
+              <p class="project-card__desc">The private operating system that runs my studio: leads, proposals, pricing and invoicing, automated video production from script to publish, and AI agents that route each task to a local or cloud model. About 1,300 tests in CI.</p>
               <div class="project-card__role">Mine — product, design &amp; build</div>
               <ul class="project-card__tags">
                 <li>Next.js 16</li>
-                <li>Claude API</li>
+                <li>LLM APIs</li>
                 <li>SQLite</li>
                 <li>n8n</li>
                 <li>ffmpeg</li>
@@ -339,14 +339,14 @@
                           srcset="assets/projects/webrift/hero-480.avif 480w, assets/projects/webrift/hero-720.avif 720w, assets/projects/webrift/hero-1080.avif 1080w, assets/projects/webrift/hero-1440.avif 1440w">
                   <source type="image/webp" sizes="(min-width: 900px) min(45vw, 620px), 100vw"
                           srcset="assets/projects/webrift/hero-480.webp 480w, assets/projects/webrift/hero-720.webp 720w, assets/projects/webrift/hero-1080.webp 1080w, assets/projects/webrift/hero-1440.webp 1440w">
-                  <img src="assets/projects/webrift/hero.png" alt="WebRift agency website" width="1440" height="900" loading="lazy" decoding="async">
+                  <img src="assets/projects/webrift/hero.png" alt="WebRift studio website" width="1440" height="900" loading="lazy" decoding="async">
                 </picture>
               </div>
             </div>
             <div class="project-card__body">
-              <span class="project-card__state">Live · my agency since April 2026</span>
-              <h3 class="project-card__title">WebRift — Agency Brand &amp; Website</h3>
-              <p class="project-card__desc">My own agency’s site, written as plain code and built by a small script: no framework, no page builder. Design, copy, motion and code are mine.</p>
+              <span class="project-card__state">Live · my studio since April 2026</span>
+              <h3 class="project-card__title">WebRift — Studio Brand &amp; Website</h3>
+              <p class="project-card__desc">My own studio’s site, written as plain code and built by a small script: no framework, no page builder. Design, copy, motion and code are mine.</p>
               <div class="project-card__role">Founder — design &amp; development</div>
               <ul class="project-card__tags">
                 <li>JavaScript</li>
@@ -429,7 +429,7 @@
         </div>
 
         <h3 class="connect__heading gs-reveal">
-          Available for contract<br>and freelance work.
+          Available for full-time <br>and contract work.
         </h3>
 
         <p class="story__lede gs-reveal" style="max-width: 720px; margin-bottom: 3rem;">
@@ -441,6 +441,14 @@
         <div class="connect__grid">
 
           <div class="connect__email-cta gs-reveal">
+            <span class="connect__email-label">Get in touch</span>
+            <p class="connect__email-desc">Email is the fastest way to reach me, for roles and for projects.</p>
+            <div class="connect__webrift">
+              <p>Email</p>
+              <a href="mailto:walid92.adra@gmail.com" data-cursor="expand">walid92.adra@gmail.com →</a>
+            </div>
+            <!-- Newsletter hidden until api.walidadra.dev moves off the paused Vercel project -->
+            <div hidden>
             <span class="connect__email-label">Stay in the loop</span>
             <p class="connect__email-desc">Occasional write-ups on production engineering — architecture decisions, trade-offs, and what broke. No spam.</p>
             <form class="connect__email-input" id="subscribeForm">
@@ -454,6 +462,7 @@
             </div>
             <div class="connect__subscribe-error" id="subscribeError" style="display: none;">
               <span>Something went wrong. Please try again.</span>
+            </div>
             </div>
 
             <div class="connect__webrift">

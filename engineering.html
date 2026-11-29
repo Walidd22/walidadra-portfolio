@@ -6,8 +6,8 @@
   <script src="js/theme-init.js"></script>
 
   <title>Engineering Notes — Walid Adra</title>
-  <meta name="description" content="How I build production systems: checkout concurrency, edge deployments, authentication from scratch and the operating system that runs my agency. Written for engineers.">
-  <meta name="keywords" content="Walid Adra, full-stack software developer, Next.js, Payload CMS, PostgreSQL, Cloudflare Workers, WebAssembly, row-level security, Playwright, Claude API">
+  <meta name="description" content="How I build production systems: checkout concurrency, edge deployments, authentication from scratch and the operating system that runs my studio. Written for engineers.">
+  <meta name="keywords" content="Walid Adra, full-stack software developer, Next.js, Payload CMS, PostgreSQL, Cloudflare Workers, WebAssembly, row-level security, Playwright, LLM APIs">
   <meta name="author" content="Walid Adra">
 
   <meta property="og:title" content="Engineering Notes — Walid Adra">
@@ -105,7 +105,7 @@
         <p class="eng-head__lede gs-reveal">
           This page shows the systems underneath the work: how they are structured, what was
           genuinely hard, and the rules I hold each of them to. Online stores, a restaurant
-          menu, WebRift OS (my agency's operating system), an ordering platform and a trading platform's interface.
+          menu, WebRift OS (my studio's operating system), an ordering platform and a trading platform's interface.
         </p>
         <p class="eng-head__lede gs-reveal">
           All of it comes from code I wrote and can walk you through line by line. Where a system
@@ -235,10 +235,10 @@
           <div class="eng-sys__main">
             <h3 class="eng-sys__title">WebRift OS</h3>
             <p class="eng-sys__body">
-              The operating system that runs my agency: leads, proposals, pricing and invoicing,
+              The operating system that runs my studio: leads, proposals, pricing and invoicing,
               and AI agents that route each task to a local or cloud model. Its video pipeline takes
-              a script to a published video. Claude drafts the script,
-              ElevenLabs voices it, the video is assembled and cut with ffmpeg, and then it is
+              a script to a published video. a language model drafts the script,
+              a voice model voices it, the video is assembled and cut with ffmpeg, and then it is
               published. n8n runs the automation around it.
             </p>
             <p class="eng-sys__hard">The hard parts</p>
@@ -249,7 +249,7 @@
               <li>About 1,300 tests, run in CI.</li>
             </ul>
             <ul class="eng-sys__stack">
-              <li>Next.js 16</li><li>TypeScript</li><li>Claude API</li><li>ElevenLabs</li><li>ffmpeg</li>
+              <li>Next.js 16</li><li>TypeScript</li><li>LLM APIs</li><li>Voice AI</li><li>ffmpeg</li>
               <li>SQLite</li><li>Litestream</li><li>n8n</li>
             </ul>
           </div>
@@ -499,8 +499,8 @@
         <div class="eng-layer gs-reveal">
           <div class="eng-layer__name">AI</div>
           <ul class="eng-layer__items">
-            <li><b>Claude API</b> script drafting in WebRift OS</li>
-            <li><b>ElevenLabs</b> the voice stage of the same pipeline</li>
+            <li><b>LLM APIs</b> script drafting in WebRift OS</li>
+            <li><b>Voice AI</b> the voice stage of the same pipeline</li>
             <li><b>Guards</b> SSRF and CSRF protection on the routes that act for a user</li>
           </ul>
         </div>
@@ -576,7 +576,7 @@
       <section class="eng-end" id="hire">
         <h2 class="eng-end__t gs-reveal">If this is the kind of engineering you need, I have room for it.</h2>
         <p class="eng-end__b gs-reveal">
-          Contract and freelance, remote, EMEA-friendly hours. I take the systems where being wrong
+          Full-time and contract, remote, EMEA-friendly hours. I take the systems where being wrong
           has a cost — money, stock, logins, personal data — and I stay with them after launch.
           Happy to walk through any of the above in a call, at whatever depth your team wants.
         </p>
