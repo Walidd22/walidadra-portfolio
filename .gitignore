@@ -18,3 +18,4 @@ node_modules/
 
 # Semgrep Guardian plugin scratch (regenerated locally)
 .semgrep/
+.wrangler/

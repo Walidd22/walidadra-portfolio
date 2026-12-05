@@ -1,0 +1,21 @@
+{
+  // walidadra.dev on Cloudflare Workers (static assets only), replacing the paused Vercel project.
+  // Deploy: npx wrangler@4.168.0 deploy   (custom domains walidadra.dev + www are under "routes")
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "walidadra-site",
+  "account_id": "a2b87e94afa4e1a62f9eb2356d6abca2",
+  "compatibility_date": "2026-11-01",
+  "main": "worker.mjs",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    // Same URLs as on Vercel: /engineering.html stays /engineering.html (no clean-URL redirects).
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "walidadra.dev", "custom_domain": true },
+    { "pattern": "www.walidadra.dev", "custom_domain": true }
+  ]
+}

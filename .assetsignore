@@ -1,0 +1,12 @@
+# Never served: repo and config files
+.git
+.gitignore
+.gitattributes
+.assetsignore
+.wrangler
+wrangler.jsonc
+vercel.json
+README.md
+node_modules
+.semgrep
+worker.mjs
